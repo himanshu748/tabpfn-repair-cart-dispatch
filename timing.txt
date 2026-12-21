@@ -1,0 +1,22 @@
+creep TabPFN {'on_or_after': 0, 'premature': 1, 'missed': 7, 'healthy_alarm': 9}
+creep rule {'on_or_after': 8, 'premature': 0, 'missed': 0, 'healthy_alarm': 0}
+creep 1 carts, penalty 0 s per healthy job, TabPFN minus rule loss (s) 11.3
+creep 1 carts, penalty 1 s per healthy job, TabPFN minus rule loss (s) 20.3
+creep 1 carts, penalty 5 s per healthy job, TabPFN minus rule loss (s) 56.3
+creep 2 carts, penalty 0 s per healthy job, TabPFN minus rule loss (s) 20.1
+creep 2 carts, penalty 1 s per healthy job, TabPFN minus rule loss (s) 29.1
+creep 2 carts, penalty 5 s per healthy job, TabPFN minus rule loss (s) 65.1
+creep 4 carts, penalty 0 s per healthy job, TabPFN minus rule loss (s) 22.9
+creep 4 carts, penalty 1 s per healthy job, TabPFN minus rule loss (s) 31.9
+creep 4 carts, penalty 5 s per healthy job, TabPFN minus rule loss (s) 67.9
+mixed TabPFN {'on_or_after': 5, 'premature': 0, 'missed': 3, 'healthy_alarm': 14}
+mixed rule {'on_or_after': 7, 'premature': 0, 'missed': 1, 'healthy_alarm': 1}
+mixed 1 carts, penalty 0 s per healthy job, TabPFN minus rule loss (s) 35.8
+mixed 1 carts, penalty 1 s per healthy job, TabPFN minus rule loss (s) 48.8
+mixed 1 carts, penalty 5 s per healthy job, TabPFN minus rule loss (s) 100.8
+mixed 2 carts, penalty 0 s per healthy job, TabPFN minus rule loss (s) 33.0
+mixed 2 carts, penalty 1 s per healthy job, TabPFN minus rule loss (s) 46.0
+mixed 2 carts, penalty 5 s per healthy job, TabPFN minus rule loss (s) 98.0
+mixed 4 carts, penalty 0 s per healthy job, TabPFN minus rule loss (s) 18.1
+mixed 4 carts, penalty 1 s per healthy job, TabPFN minus rule loss (s) 31.1
+mixed 4 carts, penalty 5 s per healthy job, TabPFN minus rule loss (s) 83.1
